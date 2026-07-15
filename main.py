@@ -18,6 +18,8 @@ def main():
     cat3 = Pet("Cat 3", 12)
     shelter.add_pet(cat3)
 
+    cat4 = Pet("Cat 4", 12)
+
 
 
 if __name__ == "__main__":
